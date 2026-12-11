@@ -1,12 +1,11 @@
-# Factor Fall
+# gh-pages: Kindling
 
-This branch only hosts a small offline maths game for phones. It shares no history
-with `main`, and `main` was not changed.
+This branch only hosts a small offline web game, served by GitHub Pages. It is separate from the Project Euler solutions on `main`, which this branch does not touch.
 
-Numbers fall; pick a prime and tap them to divide them down to 1 before they land.
-60 levels in 6 worlds, a new prime per world, bosses, stars, a shop and endless mode.
+**Kindling** is a story roguelite card game. You and a small ember creature you name climb three regions to relight the sun, through turn-based card fights, strangers on the road and campfires. Your companion's bond, traits and memories carry over between runs.
 
-- `index.html` – the whole game (no libraries)
-- `manifest.webmanifest`, `sw.js`, `icons/` – home-screen install and offline play
+- `index.html`: the whole game (no dependencies, no network)
+- `sw.js`: service worker so it works offline
+- `manifest.webmanifest`, `icons/`: home-screen install
 
-To remove it, delete the `gh-pages` branch.
+Progress is saved in the browser's localStorage.
